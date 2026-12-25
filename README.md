@@ -263,3 +263,39 @@ For AI-assisted development, see the prompts and guidelines in [`CLAUDE.md`](CLA
 ## License
 
 MIT
+
+## Support me
+
+I spent a lot of time figuring out Paraguay's tax portal (kudos to Paraguay gov for making it fairly hard to automatize) and making it work.
+
+If you find this script helpful, your Bitcoin, Monero or Litecoin donation is very much appreciated:
+
+#### Donate Bitcoin
+
+[![Pay with BTCPay](https://lnnet.work/img/paybutton/pay.svg)](https://lnnet.work/apps/2rmW6V8D4ZQjAx5G75wqTAJkE82H/pos)
+
+or
+
+```
+bc1qxwuj3rty9krmtaf6tvah6cktkaktfgx0jagtva
+```
+
+![qr-btc](https://user-images.githubusercontent.com/104267488/199220610-878b531d-5387-4fa3-b99c-702d83dbe717.png)
+
+#### Donate Monero
+
+```
+87D74aNPpJs6cfJJStv9yj7LYaAW4oJcQX1YqzpvaGokYd2dhMeYzhPNHBrBUdzKrvW9LyFkL2xVBTrhT9rpNocAAH1Z2Qt
+```
+
+![qr-xmr](https://user-images.githubusercontent.com/104267488/199220635-ae90a9cd-e4d4-4e34-b6ec-502c6f3b0517.png)
+
+#### Donate Litecoin
+
+```
+ltc1qf0lferevscf4ag8vqck5n0nuvnnwdm0g6l9yfk
+```
+
+![qr-ltc](https://user-images.githubusercontent.com/104267488/260294867-a60652f2-2209-4e57-862b-33fb5b2d90c2.png)
+
+# Thank you!
