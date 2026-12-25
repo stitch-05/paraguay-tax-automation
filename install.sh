@@ -52,7 +52,7 @@ if command -v python3 &> /dev/null; then
     echo "Found Python $PYTHON_VERSION"
 else
     echo "ERROR: Python 3 is required but not found."
-    echo "Please install Python 3.8 or higher."
+    echo "Please install Python 3.10 or higher."
     exit 1
 fi
 

@@ -138,7 +138,7 @@ To log output to a file instead of discarding it, replace `>/dev/null 2>&1` with
 
 ## Requirements
 
-- Python 3.8+
+- Python 3.10+
 - pycryptodomex
 
 ## Known Limitations
@@ -219,7 +219,7 @@ See [`tests/README.md`](tests/README.md) for detailed testing documentation.
 
 ### Continuous Integration (CI)
 
-GitHub Actions CI runs automatically on every pull request and on pushes to `main` using Python 3.8 and 3.11.
+GitHub Actions CI runs automatically on every pull request and on pushes to `main` using Python 3.10 and 3.13.
 
 Workflow file: [`.github/workflows/ci.yml`](.github/workflows/ci.yml)
 
